@@ -9,3 +9,5 @@ venv/
 data/
 out/
 *.zip
+CLAUDE.md
+CLAUDE.local.md
