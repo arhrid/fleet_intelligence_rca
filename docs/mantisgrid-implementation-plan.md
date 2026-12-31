@@ -1,8 +1,8 @@
-# MantisGrid Hackathon Implementation Plan
+# MantisGrid Event Implementation Plan
 
 ## Purpose
 
-This is the living implementation plan for the MantisGrid hackathon work. Codex should update this document at the end of each phase to capture status, validation, risks, and changes to the Plan of Record.
+This is the living implementation plan for the MantisGrid event work. Codex should update this document at the end of each phase to capture status, validation, risks, and changes to the Plan of Record.
 
 This document is intentionally operational. The Track 1 and Track 2 POR docs explain the strategy.
 
@@ -17,13 +17,13 @@ Workspace update:
 - Repo now contains a Track 1 judge-shaped Python submission: root `Dockerfile`, `run.py`, `agents.telemetry_routed`, cost/score helpers, validation helper, `REPORT.md`, and eval notes.
 - Runtime decision: keep local Python support, but ship Docker packaging at the repository root because judging builds and runs that image.
 - Latest Track 1 event details (recorded from the challenge slide, formerly `docs/RCAAdditionalInfo.JPG`) are captured in `docs/mantisgrid-track1-rca-por.md`: 12 GB telemetry, 70 answered cases, starter pack that runs end to end, 7 GLM models through Featherless, and judging emphasis on routing and explainability.
-- Official repo cloned at `$HOME/Work/Hackathon/hackathon-2026-official`; Track 1 source of truth is `track-1/`.
+- Official repo cloned at `$HOME/Work/mantisgrid-official`; Track 1 source of truth is `track-1/`.
 
 Current docs and submission files:
 
 - `mantisgrid-track1-rca-por.md`
-- `mantisgrid-codex-hackathon-guidelines.md`
-- `mantisgrid-hackathon-implementation-plan.md`
+- `mantisgrid-codex-guidelines.md`
+- `mantisgrid-implementation-plan.md`
 - `README.md`
 - `REPORT.md`
 - `eval/README.md`
@@ -33,7 +33,7 @@ Current docs and submission files:
 
 Important:
 
-At the start of the hackathon, Codex should ask the humans for the latest event updates before beginning implementation. New official details may override assumptions captured in the POR docs and this implementation plan.
+At the start of the event, Codex should ask the humans for the latest event updates before beginning implementation. New official details may override assumptions captured in the POR docs and this implementation plan.
 
 ## Working Agreements
 
@@ -46,7 +46,7 @@ At the start of the hackathon, Codex should ask the humans for the latest event 
 
 ## Team Coordination
 
-- Four people are working across the hackathon: two on Track 1 and two on Track 2.
+- Four people are working across the event: two on Track 1 and two on Track 2.
 - Track 1 work should assume one additional human collaborator may be editing the repo at the same time.
 - Before any commit or push, check `git status`, fetch the latest remote state, and integrate remote work with a normal pull/rebase.
 - Do not force-push or rewrite shared history unless the whole team explicitly agrees.
@@ -70,11 +70,11 @@ Status: `not_started`
 
 Objective:
 
-Confirm hackathon-provided updates, assets, API instructions, credentials, local runtime requirements, judging criteria, eval data, and whether MCP is required or optional.
+Confirm event-provided updates, assets, API instructions, credentials, local runtime requirements, judging criteria, eval data, and whether MCP is required or optional.
 
 Deliverables:
 
-- Captured start-of-hackathon update notes.
+- Captured start-of-event update notes.
 - Inventory of available datasets, APIs, docs, and sample eval data.
 - Located official starter pack and verified local end-to-end run command.
 - Confirmed official Docker submission contract and root-level Dockerfile requirement.
@@ -588,7 +588,7 @@ Status: `not_started`
 
 Objective:
 
-Prepare final hackathon demo flow and verify both selected tracks work.
+Prepare final event demo flow and verify both selected tracks work.
 
 Deliverables:
 
@@ -655,7 +655,7 @@ Next recommended phase:
 ## Open Coordination Questions
 
 - Which track should be implemented first if time is limited?
-- Will the event provide sample API credentials before the hackathon begins?
+- Will the event provide sample API credentials before the event begins?
 - Will public eval data be large enough to support Track 1 tuning?
 - Will Track 2 have labels/expected findings, or will judging be qualitative?
 - Are external LLM APIs allowed during judging?

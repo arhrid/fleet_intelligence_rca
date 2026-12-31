@@ -1,6 +1,6 @@
 # MantisGrid RCA
 
-Track 1 submission for the MantisGrid Hackathon 2026: Infrastructure Root Cause Analysis.
+Track 1 submission for the MantisGrid Event 2026: Infrastructure Root Cause Analysis.
 
 The project runs headless over the `Market-cloudbed-1` bundle and writes:
 
@@ -51,16 +51,16 @@ Each `evidence/<row_id>.md` file should explain the answer for human review. Our
 
 ## Official Sources
 
-The official hackathon repo may be cloned separately at:
+The official event repo may be cloned separately at:
 
 ```text
-$HOME/Work/Hackathon/hackathon-2026-official
+$HOME/Work/mantisgrid-official
 ```
 
 Track 1 source materials, starter code, and local data live under:
 
 ```text
-$HOME/Work/Hackathon/hackathon-2026-official/track-1
+$HOME/Work/mantisgrid-official/track-1
 ```
 
 ## Run
@@ -106,7 +106,7 @@ Without `RCA_MODEL`, the agent routes one dominant-candidate cases cheap-first t
 From this repo:
 
 ```bash
-cd $HOME/Work/Hackathon/MantisGridRCA
+cd $HOME/Work/MantisGridRCA
 ```
 
 Run 2 cases with the free heuristic baseline:
@@ -131,7 +131,7 @@ scripts/run_official_local.sh
 Useful options:
 
 ```bash
-OFFICIAL_TRACK1_DIR=/path/to/hackathon-2026-official/track-1 LIMIT=2 scripts/run_official_local.sh
+OFFICIAL_TRACK1_DIR=/path/to/mantisgrid-official/track-1 LIMIT=2 scripts/run_official_local.sh
 LIMIT=10 AGENT=agents.heuristic scripts/run_official_local.sh
 LIMIT=10 AGENT=agents.routed scripts/run_official_local.sh
 OUT=/tmp/rca-out LIMIT=2 scripts/run_official_local.sh
@@ -140,7 +140,7 @@ OUT=/tmp/rca-out LIMIT=2 scripts/run_official_local.sh
 By default, outputs go to:
 
 ```text
-$HOME/Work/Hackathon/hackathon-2026-official/track-1/out/local-dev/
+$HOME/Work/mantisgrid-official/track-1/out/local-dev/
 ```
 
 Do not commit the Featherless API key. Export it only in your shell.
@@ -208,5 +208,5 @@ Team-authored and team-owned work:
 - `REPORT.md`
 - `eval/README.md`
 - `docs/mantisgrid-track1-rca-por.md`
-- `docs/mantisgrid-hackathon-implementation-plan.md`
-- `docs/mantisgrid-codex-hackathon-guidelines.md`
+- `docs/mantisgrid-implementation-plan.md`
+- `docs/mantisgrid-codex-guidelines.md`

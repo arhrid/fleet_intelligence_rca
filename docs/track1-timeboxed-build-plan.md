@@ -270,7 +270,7 @@ Initial automation commands:
 
 ```bash
 RUN_NAME=mantis-10-a LIMIT=10 AGENT=agents.mantis OUT=/tmp/rca-mantis-10-a scripts/run_official_local.sh
-scripts/eval_track1.py --out /tmp/rca-mantis-10-a --queries $HOME/Work/Hackathon/hackathon-2026-official/track-1/data/Market-cloudbed-1/dev/query_dev.csv
+scripts/eval_track1.py --out /tmp/rca-mantis-10-a --queries $HOME/Work/mantisgrid-official/track-1/data/Market-cloudbed-1/dev/query_dev.csv
 ```
 
 Tuning rules:
@@ -435,7 +435,7 @@ Next validation step:
 
 ```bash
 LIMIT=10 RUN_NAME=mantis-reason-10 AGENT=agents.mantis RCA_MODEL=zai-org/GLM-4.7-Flash OUT=/tmp/rca-mantis-reason-10 scripts/run_official_local.sh
-scripts/eval_track1.py --out /tmp/rca-mantis-reason-10 --queries $HOME/Work/Hackathon/hackathon-2026-official/track-1/data/Market-cloudbed-1/dev/query_dev.csv
+scripts/eval_track1.py --out /tmp/rca-mantis-reason-10 --queries $HOME/Work/mantisgrid-official/track-1/data/Market-cloudbed-1/dev/query_dev.csv
 ```
 
 Holdout command after the next candidate-generation tweak:
@@ -497,7 +497,7 @@ Low|Medium|High. One or two sentences.
 
 ## Success Definition
 
-Good enough for this hackathon means:
+Good enough for this event means:
 
 - Valid official output shape.
 - Better than heuristic baseline.

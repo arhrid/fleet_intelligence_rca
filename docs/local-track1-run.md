@@ -5,11 +5,11 @@ Use the local virtual environment in this repo with the official Track 1 starter
 The Featherless key should only be exported in your shell or stored in a local ignored env file. Do not commit it.
 
 ```bash
-cd $HOME/Work/Hackathon/MantisGridRCA
+cd $HOME/Work/MantisGridRCA
 export FEATHERLESS_API_KEY='...'
 ```
 
-Alternatively create `$HOME/Work/Hackathon/MantisGridRCA/.env.local`:
+Alternatively create `$HOME/Work/MantisGridRCA/.env.local`:
 
 ```bash
 FEATHERLESS_API_KEY='...'
@@ -41,9 +41,9 @@ Score the latest local-dev run:
 
 ```bash
 .venv/bin/python \
-  $HOME/Work/Hackathon/hackathon-2026-official/track-1/starter/score.py \
-  --predictions $HOME/Work/Hackathon/hackathon-2026-official/track-1/out/local-dev/predictions.csv \
-  --queries $HOME/Work/Hackathon/hackathon-2026-official/track-1/data/Market-cloudbed-1/dev/query_dev.csv
+  $HOME/Work/mantisgrid-official/track-1/starter/score.py \
+  --predictions $HOME/Work/mantisgrid-official/track-1/out/local-dev/predictions.csv \
+  --queries $HOME/Work/mantisgrid-official/track-1/data/Market-cloudbed-1/dev/query_dev.csv
 ```
 
 Notes:
