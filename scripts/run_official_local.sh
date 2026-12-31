@@ -10,7 +10,7 @@ if [[ -f "$ENV_FILE" ]]; then
   set +a
 fi
 
-OFFICIAL="${OFFICIAL_TRACK1_DIR:-$HOME/Work/Hackathon/hackathon-2026-official/track-1}"
+OFFICIAL="${OFFICIAL_TRACK1_DIR:-$HOME/Work/mantisgrid-official/track-1}"
 STARTER="${STARTER_DIR:-$ROOT/starter}"
 PYTHON="${PYTHON:-$ROOT/.venv/bin/python}"
 DATASET="${DATASET:-$OFFICIAL/data/Market-cloudbed-1}"

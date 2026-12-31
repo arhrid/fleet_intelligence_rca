@@ -1,12 +1,12 @@
-# MantisGrid Hackathon Track 1: Root Cause Analysis POR
+# MantisGrid Event Track 1: Root Cause Analysis POR
 
 ## Purpose
 
-This document captures the current Plan of Record (POR) for MantisGrid Hackathon Track 1: Root Cause Analysis. It separates confirmed hackathon facts from proposed implementation choices so the plan can evolve cleanly as final event instructions, API details, datasets, and judging criteria become available.
+This document captures the current Plan of Record (POR) for MantisGrid Event Track 1: Root Cause Analysis. It separates confirmed event facts from proposed implementation choices so the plan can evolve cleanly as final event instructions, API details, datasets, and judging criteria become available.
 
 The working objective is to build a focused, accurate, and efficient RCA system that investigates real cluster incidents using telemetry evidence and produces a root-cause hypothesis with supporting evidence.
 
-## Confirmed Hackathon Facts
+## Confirmed Event Facts
 
 Based on the MantisGrid event materials and discussion so far:
 
@@ -19,7 +19,7 @@ Based on the MantisGrid event materials and discussion so far:
 - The event provides a starter pack that already runs end to end.
 - The event provides 7 GLM models through a Featherless key.
 - Participants should create their own benchmarks, including routed-model behavior versus a single-model baseline.
-- The official repo is cloned at `$HOME/Work/Hackathon/hackathon-2026-official`; Track 1 materials are under `track-1/`.
+- The official repo is cloned at `$HOME/Work/mantisgrid-official`; Track 1 materials are under `track-1/`.
 - The official starter pack is under `track-1/starter/`, with `run.py`, Dockerfile, baseline agent, scorer, cost utility, and validation scripts.
 - Final judging builds a Docker image from a root-level Dockerfile and runs `python run.py --dataset /data --queries /data/query.csv --out /out`.
 - The final agent must write `predictions.csv`, `evidence/<row_id>.md`, and `usage.jsonl`.
@@ -32,7 +32,7 @@ Based on the MantisGrid event materials and discussion so far:
 
 Based on discussion so far:
 
-- MantisGrid APIs are expected to be available for accessing hackathon data or insights.
+- MantisGrid APIs are expected to be available for accessing event data or insights.
 - MCP support may be available or required, but the current plan is to run the project locally without Docker.
 - The MCP server may be available as one interface to the data, but it does not need to be the default path if the MantisGrid APIs can be called directly.
 - Direct API access should be the default design assumption; MCP should remain an optional adapter unless final instructions require it.
@@ -55,7 +55,7 @@ The Track 1 challenge slide adds the following concrete deliverables and success
 
 ## Product Signals From MantisGrid
 
-MantisGrid's public website and blog framing are useful context for shaping the RCA solution, even though they are not hackathon-specific requirements.
+MantisGrid's public website and blog framing are useful context for shaping the RCA solution, even though they are not event-specific requirements.
 
 Relevant signals:
 
@@ -161,7 +161,7 @@ Rationale:
 - The event appears designed for laptop-based participation.
 - The datasets and/or API access can be handled locally.
 - No model training is required.
-- Local execution reduces setup risk during the hackathon.
+- Local execution reduces setup risk during the event.
 - The system remains demoable without cloud deployment.
 
 ### Runtime
@@ -183,7 +183,7 @@ Rationale:
 
 - Strong fit for telemetry analysis, data processing, LLM orchestration, and quick UI work.
 - Good support for DuckDB, Polars, Pandas, OpenTelemetry-related data formats, Streamlit, and evaluation scripts.
-- Faster iteration during a short hackathon than a native app or heavier service stack.
+- Faster iteration during a short event than a native app or heavier service stack.
 
 ## Data and API Layer
 
@@ -532,7 +532,7 @@ This design keeps the important control points local:
 - Every tool call and result summary can be logged for scoring and debugging.
 - Direct API, local cache, or MCP implementations can be swapped behind the same tool schema.
 
-Initial preference: use a provider-independent manual JSON tool loop unless provider-native tool calling becomes materially easier or more reliable. This keeps the RCA harness portable and easier to debug during the hackathon.
+Initial preference: use a provider-independent manual JSON tool loop unless provider-native tool calling becomes materially easier or more reliable. This keeps the RCA harness portable and easier to debug during the event.
 
 ## Constrained Telemetry Tools
 
@@ -771,7 +771,7 @@ runs/
     ...
 ```
 
-The hackathon workflow should prioritize getting this loop running early:
+The event workflow should prioritize getting this loop running early:
 
 1. Load incidents.
 2. Run one incident end-to-end.
@@ -801,7 +801,7 @@ Success criteria during tuning:
 
 ### Practical Tuning Guidelines Under Time Pressure
 
-During the hackathon, tuning should be failure-driven rather than random prompt tweaking.
+During the event, tuning should be failure-driven rather than random prompt tweaking.
 
 For each failed or weak eval case, inspect:
 
@@ -889,7 +889,7 @@ change_to_try
 result_after_change
 ```
 
-The tuning table is the hackathon control panel. It keeps iteration grounded in observed failures and helps avoid overfitting to one dramatic incident.
+The tuning table is the event control panel. It keeps iteration grounded in observed failures and helps avoid overfitting to one dramatic incident.
 
 ## Explicit Non-Goals for the Initial Build
 
@@ -907,7 +907,7 @@ Do not start with:
 Rationale:
 
 - These options add setup and demo risk without directly improving the core Track 1 scoring problem.
-- The hackathon value is in the RCA reasoning loop, tool design, and evaluation quality.
+- The event value is in the RCA reasoning loop, tool design, and evaluation quality.
 
 ## Extension Path to Track 2
 
@@ -975,7 +975,7 @@ This is a proposed shape only. The actual structure should adapt once the provid
 - What is the expected answer format for time, component, cause, symptoms, and evidence?
 - Will judging prioritize exact root-cause classification, natural-language explanation, evidence quality, latency, cost, or a combination?
 - Are external LLM APIs allowed during judging?
-- Are there limits on internet access, API keys, or cloud inference during the hackathon?
+- Are there limits on internet access, API keys, or cloud inference during the event?
 - Is the 12 GB telemetry delivered as one archive, multiple files, or API-backed records?
 - Are traces OpenTelemetry-compatible or in a custom format?
 - Is topology, dependency, configuration, deployment, or scheduling-change data available?

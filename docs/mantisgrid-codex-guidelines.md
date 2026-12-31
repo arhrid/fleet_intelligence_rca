@@ -1,8 +1,8 @@
-# MantisGrid Hackathon Codex Guidelines
+# MantisGrid Event Codex Guidelines
 
 ## Purpose
 
-This guide describes how Codex should work during the MantisGrid hackathon. It complements the Track 1 and Track 2 POR docs.
+This guide describes how Codex should work during the MantisGrid event. It complements the Track 1 and Track 2 POR docs.
 
 The goal is to keep Codex focused, incremental, testable, and aligned with the current Plan of Record while leaving clear checkpoints for human review.
 
@@ -11,15 +11,15 @@ The goal is to keep Codex focused, incremental, testable, and aligned with the c
 Before starting implementation work, Codex should read:
 
 - `mantisgrid-track1-rca-por.md`
-- `mantisgrid-hackathon-implementation-plan.md`
+- `mantisgrid-implementation-plan.md`
 
 The POR docs describe what we are building and why. The implementation plan describes the current phase, status, and next checkpoint.
 
-## Start-of-Hackathon Update Intake
+## Start-of-Event Update Intake
 
-At the start of the hackathon, and before beginning implementation, Codex should explicitly ask the humans for the latest event updates, instructions, files, API docs, credentials guidance, judging criteria, and any verbal clarifications.
+At the start of the event, and before beginning implementation, Codex should explicitly ask the humans for the latest event updates, instructions, files, API docs, credentials guidance, judging criteria, and any verbal clarifications.
 
-New hackathon-provided information may override assumptions in the POR docs and implementation plan.
+New event-provided information may override assumptions in the POR docs and implementation plan.
 
 Codex should treat the current docs as the best-known plan, not immutable truth. When new official event details conflict with earlier assumptions, Codex should:
 
